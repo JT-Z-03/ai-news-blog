@@ -1,0 +1,77 @@
+---
+title: "AI 热点日报 | 2026年12月1日"
+date: 2026-12-01T00:00:00+08:00
+publishDate: 2026-12-01T08:04:28+08:00
+lastmod: 2026-12-01T08:04:28+08:00
+draft: false
+tags: ["AI", "日报"]
+categories: ["日报"]
+slug: ai-hot-2026-12-01
+description: 2026年12月1日 AI HOT 滚动精选，关注 Cursor 更名、Claude 企业项目测试、Olmicro 小模型、GitHub Copilot 代码审查、METR 研究试点与 OpenAI 安全提案。
+aihot_ids: ["m8c24apq027wraj5ahmyt15v7", "plfyu8038vg1p0ghs9zbakkdu", "juzhhwdu7zm960v01gtvy9hrd", "a2cu897elot1wbp3w267u0hgz", "onefohprc1sh702nivqdhtywq", "e8bxffb0wu0rlxllo1g0army2"]
+---
+
+> 取材参考 [AI HOT](https://aihot.news/) 及各条原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 6 条。本次取材截止北京时间 12 月 1 日 07:58。
+
+---
+
+## 模型与产品
+
+### Cursor 桌面端更名为 Grok Build
+
+Grok Build 的官方公告标注 11 月 30 日，Cursor 官方论坛于北京时间 12 月 1 日凌晨同步确认。Cursor 桌面端改称 Grok Build，终端版 Grok Build TUI 改用 Cursor 的智能体运行框架并支持第三方模型。原有编辑器和智能体会话可继续使用，重新设计的 Agents Window 已进入公开测试。
+
+团队还宣布，Slack、GitHub 等集成里的 `@Cursor` 从 12 月 7 日起改用 `@Build`，现有命令行和 API 的 `agent` 调用可继续使用。
+
+🔗 [Grok Build 官方公告](https://grok.com/news/cursor-is-now-grok-build) · [Cursor 官方论坛公告](https://forum.cursor.com/t/cursor-is-now-grok-build/179623)
+
+### 补充：Claude 新版项目向 Team 和 Enterprise 开放测试
+
+**12月01日 08:04 补充，原文标注 11 月 30 日。** Anthropic 开始向 Team 和 Enterprise 推送新版 Claude Projects。每个项目有一个主会话来拆分任务和汇总进度，多个线程可并行运行，云端线程能使用项目记忆并在电脑关闭后继续处理。
+
+原有项目仍可使用，符合条件的项目可由创建者选择升级。符合条件的 Team 组织将从 12 月 9 日起陆续默认启用，Enterprise 组织需由管理员开启。
+
+🔗 [Anthropic 官方公告](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
+
+### 补充：Ai2 发布五款 Olmicro 小模型，开放训练材料
+
+**12月01日 08:04 补充，原文标注 11 月 30 日。** Ai2 发布 Olmicro，五款基座语言模型的参数量从 2.75 亿到 27 亿，均支持最长 64K token 上下文。各尺寸沿用同一训练方法和混合架构，每五层中有四层使用 Gated DeltaNet 循环结构，一层使用全注意力，以降低长上下文的内存开销。
+
+Ai2 同时公布了中间检查点、训练数据与代码，便于研究者对比模型在不同尺寸和训练阶段的表现。
+
+🔗 [Ai2 官方公告](https://allenai.org/blog/olmicro) · [Ai2 模型与训练代码](https://github.com/allenai/olmicro)
+
+### GitHub 披露 Copilot 代码审查三档的运行方式和取舍
+
+GitHub 于北京时间 12 月 1 日发布技术文章，介绍 Copilot 代码审查如何让多位智能体独立复核同一个拉取请求。Lite 用投票过滤重复或置信度低的发现，Balanced 和 10 月已开始公开测试的 Max 用智能体归并意见。Max 同时组合三种模型的审查结果。
+
+GitHub 公布的在线实验中，Lite、Balanced、Max 的估计召回率分别为 57%、61%、67%，审查时间中位数分别约为 4、4、12 分钟。
+
+🔗 [GitHub 技术文章](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/) · [Max 首次公开测试公告](https://github.blog/changelog/2026-10-28-copilot-code-review-merge-with-confidence-with-max-and-approvals/)
+
+---
+
+## 研究进展
+
+### 补充：METR 试点测量 AI 在固定任务中的研发提效
+
+**12月01日 08:04 补充，原文标注 11 月 30 日。** METR 招募 17 名开发者，随机分配 Fable 5 或 Opus 4.6，让他们在 8 小时内优化同一个微调脚本。最终纳入分析的两组各有 7 人。
+
+METR 估计，Fable 5 组约用 4.4 小时达到 Opus 4.6 组用 8 小时取得的成绩。在各做满 8 小时的比较中，前者优化出的脚本运行时间约为后者的一半。两项估计均未达统计显著，结果仅来自一个偏软件工程的任务。
+
+🔗 [METR 原始研究记录](https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/)
+
+---
+
+## 行业动态
+
+### 进展：OpenAI 提议为超级智能设可调整的能力上限
+
+OpenAI 官方文章标注 11 月 30 日，Greg Brockman 于北京时间 12 月 1 日凌晨分享原文。继[此前的前沿 AI 研发节奏讨论](/posts/ai-hot-2026-09-13/)，Sam Altman、Greg Brockman 和 OpenAI 联名提出两项行业标准建议。超级智能相对于人类的能力上限可随安全与对齐技术的可靠性、人类能力的发展而调整。研发跨越各级能力门槛前，应证明已有充分的保障措施。
+
+文章建议第一道门槛重点考察模型是否仍可有效监测。这是 OpenAI 单独发布的倡议。同一议题下，[Dario Amodei 的立法建议](/posts/ai-hot-2026-11-30/#进展dario-amodei-提出前沿-ai-立法原则)见 11 月 30 日日报。
+
+🔗 [OpenAI 官方原文](https://openai.com/index/people-must-remain-in-control-of-the-future/)
+
+---
+*AI 热点日报 · 作者 ZestJT · 数据来源 AI HOT（aihot.news）*
