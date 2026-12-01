@@ -2,16 +2,16 @@
 title: "AI 热点日报 | 2026年12月1日"
 date: 2026-12-01T00:00:00+08:00
 publishDate: 2026-12-01T08:04:28+08:00
-lastmod: 2026-12-01T08:04:28+08:00
+lastmod: 2026-12-01T14:06:20+08:00
 draft: false
 tags: ["AI", "日报"]
 categories: ["日报"]
 slug: ai-hot-2026-12-01
-description: 2026年12月1日 AI HOT 滚动精选，关注 Cursor 更名、Claude 企业项目测试、Olmicro 小模型、GitHub Copilot 代码审查、METR 研究试点与 OpenAI 安全提案。
-aihot_ids: ["m8c24apq027wraj5ahmyt15v7", "plfyu8038vg1p0ghs9zbakkdu", "juzhhwdu7zm960v01gtvy9hrd", "a2cu897elot1wbp3w267u0hgz", "onefohprc1sh702nivqdhtywq", "e8bxffb0wu0rlxllo1g0army2"]
+description: 2026年12月1日 AI HOT 滚动精选，共 8 条。午间新增阶跃星辰 Step 5 正式版与 Gemini 4 Carbon 参与的三维 Hadwiger 覆盖猜想预印本。
+aihot_ids: ["m8c24apq027wraj5ahmyt15v7", "plfyu8038vg1p0ghs9zbakkdu", "juzhhwdu7zm960v01gtvy9hrd", "a2cu897elot1wbp3w267u0hgz", "onefohprc1sh702nivqdhtywq", "e8bxffb0wu0rlxllo1g0army2", "v3h3v8b98rs158cldei2dgxf4", "z4eqhh1qy74gpxp4ipt3pk2yo"]
 ---
 
-> 取材参考 [AI HOT](https://aihot.news/) 及各条原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 6 条。本次取材截止北京时间 12 月 1 日 07:58。
+> 取材参考 [AI HOT](https://aihot.news/) 及各条原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 8 条。本次取材截止北京时间 12 月 1 日 14:01。
 
 ---
 
@@ -49,6 +49,14 @@ GitHub 公布的在线实验中，Lite、Balanced、Max 的估计召回率分别
 
 🔗 [GitHub 技术文章](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/) · [Max 首次公开测试公告](https://github.blog/changelog/2026-10-28-copilot-code-review-merge-with-confidence-with-max-and-approvals/)
 
+### 进展：阶跃星辰开放 Step 5 正式版 API
+
+**12月01日 14:06 补充。** 继[10 月开放 Step 5 Preview 权重](/posts/ai-hot-2026-10-15/)后，阶跃星辰于北京时间 12 月 1 日宣布 Step 5 正式版可用。开发者可用模型 ID `step-5` 调用 API。模型总参数 6000 亿，每个 token 激活 270 亿，支持文本、图片和视频输入，上下文窗口为 100 万 token。新版把推理强度从三档增至五档。
+
+在 Artificial Analysis 的综合评测中，正式版得 40 分，预览版为 29 分。阶跃星辰表示将开放正式版权重，暂未给出日期。
+
+🔗 [阶跃星辰官方发布帖](https://x.com/StepFun_ai/status/2127593712020799889) · [官方模型文档](https://platform.stepfun.ai/docs/en/guides/models/step-5) · [Artificial Analysis 独立评测](https://artificialanalysis.ai/providers/stepfun/)
+
 ---
 
 ## 研究进展
@@ -60,6 +68,14 @@ GitHub 公布的在线实验中，Lite、Balanced、Max 的估计召回率分别
 METR 估计，Fable 5 组约用 4.4 小时达到 Opus 4.6 组用 8 小时取得的成绩。在各做满 8 小时的比较中，前者优化出的脚本运行时间约为后者的一半。两项估计均未达统计显著，结果仅来自一个偏软件工程的任务。
 
 🔗 [METR 原始研究记录](https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/)
+
+### 补充：研究者公布 Gemini 4 Carbon 参与的三维 Hadwiger 猜想证明
+
+**12月01日 14:06 补充，预印本于 11 月 24 日首次提交，11 月 27 日更新。** Google Research 于北京时间 12 月 1 日分享了与伊利诺伊大学研究者合作的结果。预印本给出了三维 Hadwiger 覆盖猜想的证明：任意三维凸体都能用自身按同一比例缩小、再平移得到的至多八个副本覆盖。
+
+作者披露，基于 Gemini 4 Carbon 的实验系统在研究人员少量引导下找到证明，另一套基于同一模型的系统完成了 Lean 4 形式化验证。三位作者复核了数学内容并整理成文。
+
+🔗 [Google Research 官方发布帖](https://x.com/GoogleResearch/status/2127502796509651115) · [arXiv 预印本及 Lean 4 附件](https://arxiv.org/abs/2611.32334) · [论文正文与 AI 使用说明](https://arxiv.org/html/2611.32334v3)
 
 ---
 
