@@ -2,16 +2,16 @@
 title: "AI 热点日报 | 2026年12月1日"
 date: 2026-12-01T00:00:00+08:00
 publishDate: 2026-12-01T08:04:28+08:00
-lastmod: 2026-12-01T14:06:20+08:00
+lastmod: 2026-12-01T22:06:12+08:00
 draft: false
 tags: ["AI", "日报"]
 categories: ["日报"]
 slug: ai-hot-2026-12-01
-description: 2026年12月1日 AI HOT 滚动精选，共 8 条。午间新增阶跃星辰 Step 5 正式版与 Gemini 4 Carbon 参与的三维 Hadwiger 覆盖猜想预印本。
-aihot_ids: ["m8c24apq027wraj5ahmyt15v7", "plfyu8038vg1p0ghs9zbakkdu", "juzhhwdu7zm960v01gtvy9hrd", "a2cu897elot1wbp3w267u0hgz", "onefohprc1sh702nivqdhtywq", "e8bxffb0wu0rlxllo1g0army2", "v3h3v8b98rs158cldei2dgxf4", "z4eqhh1qy74gpxp4ipt3pk2yo"]
+description: 2026年12月1日 AI HOT 滚动精选，共 9 条。晚间补充 DeepInfer 的昇腾推理优化与基准测试，午间关注 Step 5 正式版与三维 Hadwiger 覆盖猜想预印本。
+aihot_ids: ["m8c24apq027wraj5ahmyt15v7", "plfyu8038vg1p0ghs9zbakkdu", "juzhhwdu7zm960v01gtvy9hrd", "a2cu897elot1wbp3w267u0hgz", "onefohprc1sh702nivqdhtywq", "e8bxffb0wu0rlxllo1g0army2", "v3h3v8b98rs158cldei2dgxf4", "z4eqhh1qy74gpxp4ipt3pk2yo", "ad7vg3afd3adoivb1d5xzzqcz"]
 ---
 
-> 取材参考 [AI HOT](https://aihot.news/) 及各条原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 8 条。本次取材截止北京时间 12 月 1 日 14:01。
+> 取材参考 [AI HOT](https://aihot.news/) 及各条原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 9 条。本次取材截止北京时间 12 月 1 日 22:02。
 
 ---
 
@@ -56,6 +56,14 @@ GitHub 公布的在线实验中，Lite、Balanced、Max 的估计召回率分别
 在 Artificial Analysis 的综合评测中，正式版得 40 分，预览版为 29 分。阶跃星辰表示将开放正式版权重，暂未给出日期。
 
 🔗 [阶跃星辰官方发布帖](https://x.com/StepFun_ai/status/2127593712020799889) · [官方模型文档](https://platform.stepfun.ai/docs/en/guides/models/step-5) · [Artificial Analysis 独立评测](https://artificialanalysis.ai/providers/stepfun/)
+
+### 进展：DeepInfer 更新昇腾推理实现，新增性能基准
+
+**12月01日 22:06 补充，官方变更记录标注 11 月 28 日。** 继[10 月首次开源 DeepInfer](/posts/ai-hot-2026-10-20/)后，DeepSeek 在北京时间 12 月 1 日更新了公开仓库。新版为昇腾 950DT 加入融合注意力和确定性采样，还优化了专家权重的跨卡搬运和 KV 缓存内存分配。代码也更新了英伟达 SM100 的推理路径。
+
+DeepSeek 首次在仓库列出昇腾 950 的预填充与解码基准，分别用 8 张和 64 张 NPU 测量。开源版本仍提供离线推理所需的核心功能。完整在线服务还需外接 KV 缓存系统、分离式服务和跨副本负载均衡。
+
+🔗 [DeepSeek 官方代码提交](https://github.com/deepseek-ai/DeepInfer/commit/700814822b63fd04b73146b7deb346380cd90351) · [官方变更记录与测试条件](https://github.com/deepseek-ai/DeepInfer/blob/700814822b63fd04b73146b7deb346380cd90351/README.md#news)
 
 ---
 
