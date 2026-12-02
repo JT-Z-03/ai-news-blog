@@ -2,16 +2,16 @@
 title: "AI 热点日报 | 2026年12月2日"
 date: 2026-12-02T00:00:00+08:00
 publishDate: 2026-12-02T08:10:10+08:00
-lastmod: 2026-12-02T14:14:42+08:00
+lastmod: 2026-12-02T22:12:50+08:00
 draft: false
 tags: ["AI", "日报"]
 categories: ["日报"]
 slug: ai-hot-2026-12-02
-description: 2026年12月2日 AI HOT 滚动精选，共 10 条。午间补入 Claude 的 Apple Watch 语音对话、OpenRouter 的两项实测和 Anthropic 的格密码理论研究。
-aihot_ids: ["rdf82dxfo1nj2xv8805sbia3f", "cgrb73k4azcri6c69f3iu066h", "mqbic4to3t36cs9yolhl86lsp", "sdzv6ui1axqbuec03uoki9k8x", "znhd2p3gkcwkj15qljf9115wx", "dty6g0cbqyqw94lwnyc6r6qg2", "dgbsz4t9tt6668g8lrvwonamh", "a8e8erzrbsjxk6kj5yqzccuk6", "qukgpm8p1le9wuzorux9w795t", "w2f5x9l7dqcfh5p2kov0st39p", "rv7lgjzaibjjivjb70xxjmgju", "jtih1iv07snrgl6ff8pn31jwk"]
+description: 2026年12月2日 AI HOT 滚动精选，共 12 条。晚间新增 FrontierCS 2 研发评测和英国 AISI 的 Zero Energy 评测，并补充编程智能体的提示缓存成本数据。
+aihot_ids: ["rdf82dxfo1nj2xv8805sbia3f", "cgrb73k4azcri6c69f3iu066h", "mqbic4to3t36cs9yolhl86lsp", "sdzv6ui1axqbuec03uoki9k8x", "znhd2p3gkcwkj15qljf9115wx", "dty6g0cbqyqw94lwnyc6r6qg2", "dgbsz4t9tt6668g8lrvwonamh", "a8e8erzrbsjxk6kj5yqzccuk6", "qukgpm8p1le9wuzorux9w795t", "w2f5x9l7dqcfh5p2kov0st39p", "rv7lgjzaibjjivjb70xxjmgju", "jtih1iv07snrgl6ff8pn31jwk", "anylwn82d8d8m9dmmt9gvrjt9", "aluxkmd4dbekjysemas39mie5", "ealhuizdzcr8zma4n3sb315qg"]
 ---
 
-> 取材参考 [AI HOT](https://aihot.news/) 及各条原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 10 条。本次取材截止北京时间 12 月 2 日 14:07。
+> 取材参考 [AI HOT](https://aihot.news/) 及各条原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 12 条。本次取材截止北京时间 12 月 2 日 22:05。
 
 ---
 
@@ -40,6 +40,10 @@ Google DeepMind 的公告标注 12 月 1 日，北京时间 12 月 2 日凌晨�
 这组数字取自特定模型与会话。对这类多轮任务，比较输入长度时也需要看缓存命中和实际账单。
 
 🔗 [OpenRouter 实测原文](https://openrouter.ai/blog/tutorials/reduce-token-usage-ai-agents/)
+
+**12月02日 22:12 补充，Requesty 原文标注 12 月 1 日。** Requesty 分析了 10 月 24 日至 11 月 22 日经其网关转发的编程智能体请求。按该团队的估算，会话暂停 5 至 30 分钟后重建缓存的额外费用，占样本中 Claude 账单的 15.2%、GPT 账单的 0.8%。两个比例取决于这批会话的间隔、模型和调用渠道。
+
+🔗 [Requesty 账单统计与方法](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)
 
 ### 补充：Claude 支持在 Apple Watch 上语音对话
 
@@ -74,6 +78,22 @@ Google DeepMind 的公告标注 12 月 1 日，北京时间 12 月 2 日凌晨�
 全文缓存的优势主要出现在需要关联两页信息的问题上。在同一大目录的全库计数题里，给模型直接查询目录的工具比只提供文档更准确。
 
 🔗 [OpenRouter 实验与结果](https://openrouter.ai/blog/insights/rag-vs-cag/)
+
+### 补充：伯克利团队详解 FrontierCS 2 怎样评估 AI 研发能力
+
+**12月02日 22:12 补充。** 伯克利人工智能研究团队（BAIR）12 月 2 日刊文介绍 FrontierCS 2。基准已于 10 月公开，包含 13 个计算机科学领域的 48 项任务。研究者从论文配套代码中移除关键实现，给智能体 5 小时重新编写。最终提交须在所有隐藏测试负载的各项指标上超过论文作者的原始实现，才算通过。
+
+首版预印本评估了 12 个智能体。Claude Opus 5.5 搭配 Claude Code 通过 28 项，另有 16 项任务在这批试验中没有任何智能体通过。评测结果同时取决于模型和运行它的工具。
+
+🔗 [伯克利研究团队原文](https://bair.berkeley.edu/blog/2026/12/02/fcs2/) · [评测预印本](https://arxiv.org/abs/2610.29932)
+
+### 补充：英国 AISI 公布 Zero Energy 网络安全评测
+
+**12月02日 22:12 补充，官方原文标注 12 月 1 日。** 英国 AI 安全研究所（AISI）在模拟企业网络的 Zero Energy 靶场测试了三款模型。GPT‑6.2 Astra 的 12 次测试均通过。GPT‑6 Astra 通过了 11 次，另一次因基础设施问题中止。GPT‑5.6 Sol 的尝试均未通过。
+
+测试在离线环境中进行，模型的部署安全防护已关闭，靶场也没有安全团队实时响应。AISI 披露，一处配置错误使模型在起点能访问的内部系统多于预期，下一版将分别测试从外部起步和已经取得初始访问的情况。
+
+🔗 [AISI 官方评测说明](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) · [英国国家网络安全中心解读](https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response)
 
 ---
 
