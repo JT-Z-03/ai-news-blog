@@ -2,16 +2,16 @@
 title: "AI 热点日报 | 2026年12月1日"
 date: 2026-12-01T00:00:00+08:00
 publishDate: 2026-12-01T08:04:28+08:00
-lastmod: 2026-12-01T22:06:12+08:00
+lastmod: 2026-12-02T08:10:10+08:00
 draft: false
 tags: ["AI", "日报"]
 categories: ["日报"]
 slug: ai-hot-2026-12-01
-description: 2026年12月1日 AI HOT 滚动精选，共 9 条。晚间补充 DeepInfer 的昇腾推理优化与基准测试，午间关注 Step 5 正式版与三维 Hadwiger 覆盖猜想预印本。
-aihot_ids: ["m8c24apq027wraj5ahmyt15v7", "plfyu8038vg1p0ghs9zbakkdu", "juzhhwdu7zm960v01gtvy9hrd", "a2cu897elot1wbp3w267u0hgz", "onefohprc1sh702nivqdhtywq", "e8bxffb0wu0rlxllo1g0army2", "v3h3v8b98rs158cldei2dgxf4", "z4eqhh1qy74gpxp4ipt3pk2yo", "ad7vg3afd3adoivb1d5xzzqcz"]
+description: 2026年12月1日 AI HOT 滚动精选，共 11 条。12月2日早间补入 Ai2 的 DR Tulu 2 和 OpenAI 融资进展，另有 DeepInfer 昇腾推理更新、Step 5 正式版和三维 Hadwiger 猜想预印本。
+aihot_ids: ["m8c24apq027wraj5ahmyt15v7", "plfyu8038vg1p0ghs9zbakkdu", "juzhhwdu7zm960v01gtvy9hrd", "a2cu897elot1wbp3w267u0hgz", "onefohprc1sh702nivqdhtywq", "e8bxffb0wu0rlxllo1g0army2", "v3h3v8b98rs158cldei2dgxf4", "z4eqhh1qy74gpxp4ipt3pk2yo", "ad7vg3afd3adoivb1d5xzzqcz", "iecwhia75qmpmniw0x32d4rst", "sjeh2vj0mhhup2ktj4echfxxp"]
 ---
 
-> 取材参考 [AI HOT](https://aihot.news/) 及各条原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 9 条。本次取材截止北京时间 12 月 1 日 22:02。
+> 取材参考 [AI HOT](https://aihot.news/) 及各条原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 11 条。本次取材截止北京时间 12 月 2 日 08:02。
 
 ---
 
@@ -85,6 +85,14 @@ METR 估计，Fable 5 组约用 4.4 小时达到 Opus 4.6 组用 8 小时取得�
 
 🔗 [Google Research 官方发布帖](https://x.com/GoogleResearch/status/2127502796509651115) · [arXiv 预印本及 Lean 4 附件](https://arxiv.org/abs/2611.32334) · [论文正文与 AI 使用说明](https://arxiv.org/html/2611.32334v3)
 
+### Ai2 发布深度研究智能体 DR Tulu 2
+
+**12月02日 08:10 补充。** Ai2 于 12 月 1 日发布 DR-Tulu2-4B，并公开模型权重、训练代码和用于生成模拟检索环境的 DR-Anything。团队从 Qwen3.5-4B 出发，在本地检索环境中训练智能体，覆盖通用网页、科学和金融三个领域。
+
+在 Ai2 公布的对比中，该模型在 10 项深度研究基准中的 9 项超过其他参评开放智能体。评测中的 9 项使用实时网页搜索，另 1 项使用固定文档集。
+
+🔗 [Ai2 发布原文](https://huggingface.co/blog/allenai/dr-tulu2) · [Ai2 代码仓库](https://github.com/allenai/dr-tulu2)
+
 ---
 
 ## 行业动态
@@ -96,6 +104,12 @@ OpenAI 官方文章标注 11 月 30 日，Greg Brockman 于北京时间 12 月 1
 文章建议第一道门槛重点考察模型是否仍可有效监测。这是 OpenAI 单独发布的倡议。同一议题下，[Dario Amodei 的立法建议](/posts/ai-hot-2026-11-30/#进展dario-amodei-提出前沿-ai-立法原则)见 11 月 30 日日报。
 
 🔗 [OpenAI 官方原文](https://openai.com/index/people-must-remain-in-control-of-the-future/)
+
+### 进展：媒体称 OpenAI 的 200 亿美元融资仍在推进
+
+**12月02日 08:10 补充。** 继[11 月披露完成约 110 亿美元首批融资](/posts/ai-hot-2026-11-07/)后，《金融时报》于 12 月 1 日援引知情人士报道称，OpenAI 仍在争取完成这一轮融资。彭博同日也报道该轮目标为 200 亿美元、目标估值为 1.25 万亿美元。截至本轮取材，整轮完成尚无公司公告。
+
+🔗 [《金融时报》原始报道](https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26) · [路透转述](https://www.investing.com/news/stock-market-news/openai-struggles-to-close-20-billion-fundraise-as-investor-doubts-grow-ft-reports-5057454) · [彭博报道](https://uk.finance.yahoo.com/news/openai-cash-burn-hit-45-185708883.html)
 
 ---
 *AI 热点日报 · 作者 ZestJT · 数据来源 AI HOT（aihot.news）*
