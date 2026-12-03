@@ -2,16 +2,16 @@
 title: "AI 热点日报 | 2026年12月2日"
 date: 2026-12-02T00:00:00+08:00
 publishDate: 2026-12-02T08:10:10+08:00
-lastmod: 2026-12-03T08:09:20+08:00
+lastmod: 2026-12-03T14:11:27+08:00
 draft: false
 tags: ["AI", "日报"]
 categories: ["日报"]
 slug: ai-hot-2026-12-02
-description: 2026年12月2日 AI HOT 滚动精选，共 14 条。补入 OpenAI 扩大 Dots 的开放范围及 Ai2 发布 MolmoWeb 2，涵盖模型、研究与行业进展。
-aihot_ids: ["rdf82dxfo1nj2xv8805sbia3f", "cgrb73k4azcri6c69f3iu066h", "mqbic4to3t36cs9yolhl86lsp", "sdzv6ui1axqbuec03uoki9k8x", "znhd2p3gkcwkj15qljf9115wx", "dty6g0cbqyqw94lwnyc6r6qg2", "dgbsz4t9tt6668g8lrvwonamh", "a8e8erzrbsjxk6kj5yqzccuk6", "qukgpm8p1le9wuzorux9w795t", "w2f5x9l7dqcfh5p2kov0st39p", "rv7lgjzaibjjivjb70xxjmgju", "jtih1iv07snrgl6ff8pn31jwk", "anylwn82d8d8m9dmmt9gvrjt9", "aluxkmd4dbekjysemas39mie5", "ealhuizdzcr8zma4n3sb315qg", "lk1pi512d2ghitztfsmmmzd4g", "kgvvkphh87ei8sz8ucd2dfiap"]
+description: 2026年12月2日 AI HOT 滚动精选，共 15 条。包括亚马逊 Ergo、Ai2 MolmoWeb 2、OpenAI Dots 扩区和 Browser Use 的多智能体工程复盘。
+aihot_ids: ["rdf82dxfo1nj2xv8805sbia3f", "cgrb73k4azcri6c69f3iu066h", "mqbic4to3t36cs9yolhl86lsp", "sdzv6ui1axqbuec03uoki9k8x", "znhd2p3gkcwkj15qljf9115wx", "dty6g0cbqyqw94lwnyc6r6qg2", "dgbsz4t9tt6668g8lrvwonamh", "a8e8erzrbsjxk6kj5yqzccuk6", "qukgpm8p1le9wuzorux9w795t", "w2f5x9l7dqcfh5p2kov0st39p", "rv7lgjzaibjjivjb70xxjmgju", "jtih1iv07snrgl6ff8pn31jwk", "anylwn82d8d8m9dmmt9gvrjt9", "aluxkmd4dbekjysemas39mie5", "ealhuizdzcr8zma4n3sb315qg", "lk1pi512d2ghitztfsmmmzd4g", "kgvvkphh87ei8sz8ucd2dfiap", "ckfffpriitxvqxsrq2xnyy7nz"]
 ---
 
-> 取材参考 [AI HOT](https://aihot.news/) 及各条原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 14 条。本次取材截止北京时间 12 月 3 日 08:03。
+> 取材参考 [AI HOT](https://aihot.news/) 及各条原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 15 条。本次取材截止北京时间 12 月 3 日 14:01。
 
 ---
 
@@ -126,6 +126,14 @@ Google DeepMind 的公告标注 12 月 1 日，北京时间 12 月 2 日凌晨�
 继[美国多地总检察长反对随平台出售私密聊天记录](/posts/ai-hot-2026-11-26/)后，美国破产法院在当地时间 11 月 30 日批准 Smirks and Pangs Acquisition LLC 作为相关资产的基准竞标方。其报价含 1,000 万美元现金及承接约定负债。另据法院案卷，出售听证已改至美东时间 12 月 7 日和 8 日。原定 12 月 1 日的拍卖是否举行、由谁赢得，截至本次取材仍无公开确认。
 
 🔗 [法院基准竞标命令](https://cases.stretto.com/public/x936/14939/PLEADINGS/1493911302680000000086.pdf) · [债务人报价文件](https://cases.stretto.com/public/x936/14939/PLEADINGS/1493911152680000000001.pdf) · [法院听证改期通知](https://cases.stretto.com/public/x936/14939/PLEADINGS/1493911302680000000138.pdf) · [TechCrunch 跟进报道](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/)
+
+### 补充：Browser Use 公开多智能体协作的生产实践
+
+**12月03日 14:11 补充，原文发表于 11 月 27 日。** Browser Use 工程师 Sarath Suresh 介绍，团队通过一个聊天线程协调约 30 个智能体。据他统计，文章发布前 30 天，团队合并的 1,250 项变更中，有 1,014 项（约 81%）由智能体完成。
+
+按该团队描述，每项变更都会经过代码复核和预发布测试。协调者负责正式发布，监控智能体可以回滚，高风险变更仍需人工批准。
+
+🔗 [Browser Use 工程复盘原文](https://browser-use.com/posts/software-factory-part-1)
 
 ### OpenRouter 公布付费文本模型的挂牌价分布
 
