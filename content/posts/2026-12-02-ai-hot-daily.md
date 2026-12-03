@@ -2,16 +2,16 @@
 title: "AI 热点日报 | 2026年12月2日"
 date: 2026-12-02T00:00:00+08:00
 publishDate: 2026-12-02T08:10:10+08:00
-lastmod: 2026-12-02T22:12:50+08:00
+lastmod: 2026-12-03T08:09:20+08:00
 draft: false
 tags: ["AI", "日报"]
 categories: ["日报"]
 slug: ai-hot-2026-12-02
-description: 2026年12月2日 AI HOT 滚动精选，共 12 条。晚间新增 FrontierCS 2 研发评测和英国 AISI 的 Zero Energy 评测，并补充编程智能体的提示缓存成本数据。
-aihot_ids: ["rdf82dxfo1nj2xv8805sbia3f", "cgrb73k4azcri6c69f3iu066h", "mqbic4to3t36cs9yolhl86lsp", "sdzv6ui1axqbuec03uoki9k8x", "znhd2p3gkcwkj15qljf9115wx", "dty6g0cbqyqw94lwnyc6r6qg2", "dgbsz4t9tt6668g8lrvwonamh", "a8e8erzrbsjxk6kj5yqzccuk6", "qukgpm8p1le9wuzorux9w795t", "w2f5x9l7dqcfh5p2kov0st39p", "rv7lgjzaibjjivjb70xxjmgju", "jtih1iv07snrgl6ff8pn31jwk", "anylwn82d8d8m9dmmt9gvrjt9", "aluxkmd4dbekjysemas39mie5", "ealhuizdzcr8zma4n3sb315qg"]
+description: 2026年12月2日 AI HOT 滚动精选，共 14 条。补入 OpenAI 扩大 Dots 的开放范围及 Ai2 发布 MolmoWeb 2，涵盖模型、研究与行业进展。
+aihot_ids: ["rdf82dxfo1nj2xv8805sbia3f", "cgrb73k4azcri6c69f3iu066h", "mqbic4to3t36cs9yolhl86lsp", "sdzv6ui1axqbuec03uoki9k8x", "znhd2p3gkcwkj15qljf9115wx", "dty6g0cbqyqw94lwnyc6r6qg2", "dgbsz4t9tt6668g8lrvwonamh", "a8e8erzrbsjxk6kj5yqzccuk6", "qukgpm8p1le9wuzorux9w795t", "w2f5x9l7dqcfh5p2kov0st39p", "rv7lgjzaibjjivjb70xxjmgju", "jtih1iv07snrgl6ff8pn31jwk", "anylwn82d8d8m9dmmt9gvrjt9", "aluxkmd4dbekjysemas39mie5", "ealhuizdzcr8zma4n3sb315qg", "lk1pi512d2ghitztfsmmmzd4g", "kgvvkphh87ei8sz8ucd2dfiap"]
 ---
 
-> 取材参考 [AI HOT](https://aihot.news/) 及各条原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 12 条。本次取材截止北京时间 12 月 2 日 22:05。
+> 取材参考 [AI HOT](https://aihot.news/) 及各条原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 14 条。本次取材截止北京时间 12 月 3 日 08:03。
 
 ---
 
@@ -52,6 +52,14 @@ Google DeepMind 的公告标注 12 月 1 日，北京时间 12 月 2 日凌晨�
 在此前已开放的[月度回顾](/posts/ai-hot-2026-11-25/)中，Claude 也开始显示估算的使用时长，统计从 11 月 22 日起算。
 
 🔗 [Claude 官方更新日志](https://support.claude.com/en/articles/12138966-release-notes#h_9e1d18f3fa) · [Apple Watch 使用说明](https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch)
+
+### 进展：ChatGPT Dots 向全球 Plus 用户开放
+
+**12月03日 08:09 补充。** OpenAI 在 12 月 2 日宣布，[9 月推出的 Dots](/posts/ai-hot-2026-09-30/)扩大到全球 Plus 用户，也在欧洲经济区、英国和瑞士开放。公告列出的适用套餐还包括 Pro、Business Standard 和 Business Premium，Enterprise 默认启用。
+
+经用户批准，Dots 可以用保存在用户密码管理器里的凭据登录网站。美国的 Plus 和 Pro 用户还可通过 ChatGPT Wallet 结账，每笔购买都需要用户确认。
+
+🔗 [OpenAI 官方公告](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/)
 
 ---
 
@@ -94,6 +102,14 @@ Google DeepMind 的公告标注 12 月 1 日，北京时间 12 月 2 日凌晨�
 测试在离线环境中进行，模型的部署安全防护已关闭，靶场也没有安全团队实时响应。AISI 披露，一处配置错误使模型在起点能访问的内部系统多于预期，下一版将分别测试从外部起步和已经取得初始访问的情况。
 
 🔗 [AISI 官方评测说明](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) · [英国国家网络安全中心解读](https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response)
+
+### Ai2 发布开放权重网页智能体 MolmoWeb 2
+
+**12月03日 08:09 补充。** 美国艾伦人工智能研究所（Ai2）在 12 月 2 日发布 MolmoWeb 2，提供三种尺寸的权重，以及训练数据、代码和评测工具。模型通过查看网页画面操作浏览器，训练覆盖需要在多个网站之间收集和核对信息的任务。
+
+据 Ai2 的评测，27B 版本加入强化学习后，在 Online-Mind2Web 的任务成功率从 64.8% 升至 75.3%，在长流程基准 Odysseys 上完整通过的任务比例从 37.8% 升至 46.0%。这些数字受测试网站和评分方式影响。
+
+🔗 [Ai2 发布原文](https://huggingface.co/blog/allenai/molmoweb2) · [Ai2 技术报告](https://allenai.org/papers/molmoweb2)
 
 ---
 
