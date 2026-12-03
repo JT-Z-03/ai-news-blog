@@ -2,20 +2,28 @@
 title: "AI 热点日报 | 2026年12月3日"
 date: 2026-12-03T00:00:00+08:00
 publishDate: 2026-12-03T08:09:20+08:00
-lastmod: 2026-12-03T08:09:20+08:00
+lastmod: 2026-12-03T22:04:22+08:00
 draft: false
 tags: ["AI", "日报"]
 categories: ["日报"]
 slug: ai-hot-2026-12-03
-description: 2026年12月3日 AI HOT 滚动精选，共 9 条。Google 推出 Gemini 4 实时语音与同传模型，Gemini 免费代办扩大覆盖，Anthropic 公布 Claude 用户幸福感研究。
-aihot_ids: ["ubu8f35tq1clz0ejtx6su14jv", "rwk3pz40azp5tgk42sevckodh", "tld1hlnwle6eandegfrjdz0t3", "chrgc1dl45ystu00s2tfrddnj", "v1m0m6kqoatp2d26k1lba56kr", "uiz35dw3p5guvqfxg3ns5cppj", "qic7e801g4tes4ut069vhgixi", "kzwio2uuw40ylholgjqs6a2fx", "z74xxdlb3xi6iw7jylpqb5613"]
+description: 2026年12月3日 AI HOT 滚动精选，共 11 条。面壁智能发布 MiniCPM5 端侧模型，美国 NSA 呼吁国家安全系统加快后量子密码迁移，Google 推出 Gemini 4 实时语音与同传模型。
+aihot_ids: ["ubu8f35tq1clz0ejtx6su14jv", "rwk3pz40azp5tgk42sevckodh", "tld1hlnwle6eandegfrjdz0t3", "chrgc1dl45ystu00s2tfrddnj", "v1m0m6kqoatp2d26k1lba56kr", "uiz35dw3p5guvqfxg3ns5cppj", "qic7e801g4tes4ut069vhgixi", "kzwio2uuw40ylholgjqs6a2fx", "z74xxdlb3xi6iw7jylpqb5613", "uoe9i1e84aptoxgf8nhk6zp68", "ad61oe340jk6j3nh81x1591d0"]
 ---
 
-> 取材参考 [AI HOT](https://aihot.news/) 及各条原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 9 条。本次取材截止北京时间 12 月 3 日 08:03。
+> 取材参考 [AI HOT](https://aihot.news/) 及各条原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 11 条。本次取材截止北京时间 12 月 3 日 21:58。
 
 ---
 
 ## 模型与产品
+
+### 面壁智能发布端侧模型 MiniCPM5-15B-A2.5B
+
+**12月03日 22:04 补充。** 面壁智能 12 月 3 日发布面向手机和个人电脑的稀疏混合专家模型。模型总参数约 150 亿，每个 token 激活约 25 亿。团队以 Apache 2.0 许可提供权重，另有适配 GGUF、MLX 等运行环境的量化版本。
+
+面壁智能报告，在 iPhone 18 Pro Max 上运行时，约 3 GB 内存占用的配置达到每秒约 30 个 token 的解码速度。这一结果取决于机型和推理配置。
+
+🔗 [面壁智能官方发布与模型说明](https://github.com/OpenBMB/MiniCPM#-changelog) · [官方 ModelScope 模型页](https://www.modelscope.cn/models/OpenBMB/MiniCPM5-15B-A2.5B)
 
 ### Google 推出 Gemini 4 Live 与 Live Translate
 
@@ -84,6 +92,14 @@ Gemini 4 Live Translate 面向语音同传，覆盖 70 多种语言。两款模�
 ---
 
 ## 行业动态
+
+### 进展补充：美国 NSA 呼吁国家安全系统加快后量子密码迁移
+
+**12月03日 22:04 补充，官方公告标注美国当地 12 月 2 日。** 美国国家安全局（NSA）建议国家安全系统的所有者、运营方和供应商立即加快迁移，优先梳理现有密码依赖，并为难以更新的固件签名和硬件信任根制定改造计划。
+
+美国国家网络总监办公室、NSA 和网络安全与基础设施安全局在联合声明中说，部分 AI 公司已告知政府，有新发现影响某些现用密码系统的安全性。三家机构目前评估，新进展尚未构成迫在眉睫的广泛威胁。声明未披露具体发现，也未将其归因于[昨日提到的 Anthropic 格密码研究](/posts/ai-hot-2026-12-02/)。
+
+🔗 [NSA 官方迁移公告](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) · [美国三个机构的联合声明](https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf)
 
 ### 补充：Perplexity 公布未遂云凭据窃取事件的防守复盘
 
