@@ -2,16 +2,16 @@
 title: "AI 热点日报 | 2026年12月4日"
 date: 2026-12-04T00:00:00+08:00
 publishDate: 2026-12-04T08:08:06+08:00
-lastmod: 2026-12-04T08:08:06+08:00
+lastmod: 2026-12-04T14:04:52+08:00
 draft: false
 tags: ["AI", "日报"]
 categories: ["日报"]
 slug: ai-hot-2026-12-04
-description: 2026年12月4日 AI HOT 滚动精选，共 9 条。Black Forest Labs 发布 FLUX 3.1 Image，Google 和微软更新医疗与语音模型，Cognition 完成逾 30 亿美元融资。
-aihot_ids: ["tjd9bbn0m2du6kv0uu4lh4hcs", "naglf45177cbsywvvtc98aeq8", "p9wcv8c5kykn1w3ua1xu01ij0", "umsqqc2wuh2pgsuzsb9xurilm", "sa7x3ajy0luf53t3idq928zru", "iz0m4664piqiidm3oegom9cct", "se5rte1whdam0v3yy699kskjz", "xvlhbknjgzhvl3zpfxr3qsa0t", "rqewu49razhy8anz26keaq4s8"]
+description: 2026年12月4日 AI HOT 滚动精选，共 16 条。午间补充千问 Qwen4-35B-A3B、混元数学实验资料、OpenRouter 智能体研究、AI 安全研究及美国芯片出口管制听证会。
+aihot_ids: ["tjd9bbn0m2du6kv0uu4lx4hcs", "naglf45177cbsywvvtc98aeq8", "p9wcv8c5kykn1w3ua1xu01ij0", "umsqqc2wuh2pgsuzsb9xurilm", "sa7x3ajy0luf53t3idq928zru", "iz0m4664piqiidm3oegom9cct", "se5rte1whdam0v3yy699kskjz", "xvlhbknjgzhvl3zpfxr3qsa0t", "rqewu49razhy8anz26keaq4s8", "bqy7fgy3szg6ibqtwh6df2eap", "qstci8ya2akqdfr6xtc3nynqa", "m9d6jt4ft6bvmh6x21eopef12", "o9epz1qd7r5pnyofxefkmab9f", "g7wvhko57mnad1e9ywaio0he8", "k484dos1zae0nszd44tmmxtjy", "dc1hnvve5qwfme72tu6bjuwdh", "ih2qaor2jm39ytx1whcloy0cc"]
 ---
 
-> 取材参考 [AI HOT](https://aihot.news/) 及各条原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 9 条。本次取材截止北京时间 12 月 4 日 08:01。
+> 取材参考 [AI HOT](https://aihot.news/) 及各条原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 16 条。本次取材截止北京时间 12 月 4 日 13:57。
 
 ---
 
@@ -55,6 +55,14 @@ aihot_ids: ["tjd9bbn0m2du6kv0uu4lh4hcs", "naglf45177cbsywvvtc98aeq8", "p9wcv8c5k
 
 🔗 [OpenRouter 官方模型页](https://openrouter.ai/minimax/minimax-m4) · [官方端点目录](https://openrouter.ai/api/v1/models/minimax/minimax-m4/endpoints)
 
+### 千问开放 Qwen4-35B-A3B，vLLM 提供首日支持
+
+**12月04日 14:04 补充。** 千问开放 Qwen4-35B-A3B 权重，采用 Apache 2.0 许可。模型使用多模态混合专家架构，支持文字、图像和视频输入，输出文字，原生上下文窗口为 100 万 token。模型主干约 350 亿参数，另有独立的 n-gram 嵌入表。
+
+vLLM 在发布当天提供部署支持，列出的硬件包括 NVIDIA Blackwell 和 Hopper、AMD MI350X 和 MI355X，以及阿里平头哥真武 PPU。
+
+🔗 [千问官方模型卡](https://huggingface.co/Qwen/Qwen4-35B-A3B) · [Hugging Face 发布说明](https://huggingface.co/blog/qwen4?view=1) · [vLLM 首日支持说明](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b)
+
 ---
 
 ## 研究进展
@@ -75,6 +83,34 @@ aihot_ids: ["tjd9bbn0m2du6kv0uu4lh4hcs", "naglf45177cbsywvvtc98aeq8", "p9wcv8c5k
 
 🔗 [Fireworks AI 官方说明](https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work) · [Specialized Intelligence Index](https://fireworks.ai/specialized-intelligence-index/)
 
+### 进展补充：腾讯混元公开 Hy4 解答开放数学问题的运行记录
+
+**12月04日 14:04 补充，数学评测结果索引标注 12 月 1 日，运行记录于北京时间 12 月 3 日发布。** 继[腾讯开放 Hy4 正式版权重](/posts/ai-hot-2026-11-20/)后，腾讯混元介绍了 HYM140 数学评测和多智能体证明流程 HyProver。团队公开了 Hy4 解出的 52 道开放问题的解答和经脱敏的运行记录。每题保留 8 次运行，共 416 次，含未解出的尝试。
+
+🔗 [腾讯混元数学评测结果](https://github.com/Tencent-Hunyuan/Hyra-results#news) · [HYM140 运行记录](https://github.com/Tencent-Hunyuan/Hyra-results/releases/tag/hym140-hy4-trajectories)
+
+### 补充：Anthropic 上调白盒监控和问题行为溯源的研究优先级
+
+**12月04日 14:04 补充，原文标注 12 月 3 日。** Anthropic 可解释性团队将更多研究投入近期和中期的安全问题，包括通过模型内部激活发现异常、追查问题行为的成因，以及定位与这些行为相关的模型组件。
+
+团队称，已在训练和内部部署中使用白盒工具，以补充现有监控。团队认为，目前这类工具的可靠性还不足以承担主要监控职责。
+
+🔗 [Anthropic 可解释性团队原文](https://transformer-circuits.pub/2026/priorities-update/index.html)
+
+### OpenRouter 对比四种智能体跨会话记忆方案
+
+**12月04日 14:04 补充。** OpenRouter 让三款模型在同一组 12 次合成开发会话中使用不同记忆方案。摘要笔记、检索及两者组合各在 48 次回答中答对 47 次，回放全量历史答对 46 次。摘要笔记的输入中位数为 639 token，全量历史为 97,341 token。
+
+跨会话统计事件次数是这组实验中最容易出错的任务。正确率差距仅有一题，结果主要反映这组合成任务的输入开销和各方案的遗漏。
+
+🔗 [OpenRouter 实验与方法](https://openrouter.ai/blog/tutorials/agent-memory/)
+
+### 补充：Meta 用 AI 评估 AEGIS-128L 密码的安全边际
+
+**12月04日 14:04 补充，Meta 页面标注原文发表于 12 月 2 日。** Meta 在 AEGIS-128L 的减轮测试版本上改进了此前公开的安全边际测量，并让独立审查者复核结果。Meta 表示，完整的 10 轮算法通过了这轮测试。
+
+🔗 [Meta Engineering 研究原文](https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/)
+
 ---
 
 ## 行业动态
@@ -94,6 +130,22 @@ Cognition 称，其按当前经营表现折算的年化收入已超过 14 亿美
 Factory 报告，在留作测试的 Zulip 代码库中，使用技能的智能体平均找出基准清单中的 90.0% 项，未使用时为 74.6%。这是 Factory 在单个留出项目上各运行五次的结果，报告也指出优先级排序没有稳定改善。
 
 🔗 [Factory 官方技术说明](https://factory.com/news/migrate-post-quantum)
+
+### 进展补充：黄仁勋出席美国参议院芯片出口管制听证会
+
+**12月04日 14:04 补充，听证会于美国东部时间 12 月 3 日举行。** 继[参议院银行委员会公布听证安排](/posts/ai-hot-2026-11-25/)后，英伟达首席执行官黄仁勋到场作证。两党议员追问先进 AI 芯片的去向、英伟达何时得知相关情况，以及如何核查下游客户。
+
+委员会主席 Tim Scott 致函要求英伟达保存与出口许可、客户尽职调查及终端用途核查有关的记录，并在 12 月 10 日前书面确认公司已发出记录保全指令。
+
+🔗 [美国参议院官方听证记录](https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls) · [委员会主席函件](https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf) · [TechCrunch 现场报道](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/)
+
+### OpenRouter 公布编码智能体的用量与会话成本
+
+**12月04日 14:04 补充。** OpenRouter 统计了 10 月 4 日至 11 月 2 日经其平台产生的命令行智能体用量。Claude Code 在专用编码智能体中 token 用量最高，占样本中所有命令行智能体用量的 22.3%。通用智能体 Hermes Agent 的总用量更高。
+
+在 Claude Code 的 10 至 49 轮会话样本中，使用 Claude Opus 5.5 和 GPT-6 Luna 的推理成本中位数分别为 1.331 美元和 0.024 美元。报告的成本只涵盖模型推理，用量榜依据 OpenRouter 的流量。
+
+🔗 [OpenRouter 排名与统计口径](https://openrouter.ai/blog/insights/ai-coding-agents/)
 
 ---
 
