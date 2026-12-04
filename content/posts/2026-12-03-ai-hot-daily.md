@@ -2,20 +2,36 @@
 title: "AI 热点日报 | 2026年12月3日"
 date: 2026-12-03T00:00:00+08:00
 publishDate: 2026-12-03T08:09:20+08:00
-lastmod: 2026-12-03T22:04:22+08:00
+lastmod: 2026-12-04T08:08:06+08:00
 draft: false
 tags: ["AI", "日报"]
 categories: ["日报"]
 slug: ai-hot-2026-12-03
-description: 2026年12月3日 AI HOT 滚动精选，共 11 条。面壁智能发布 MiniCPM5 端侧模型，美国 NSA 呼吁国家安全系统加快后量子密码迁移，Google 推出 Gemini 4 实时语音与同传模型。
-aihot_ids: ["ubu8f35tq1clz0ejtx6su14jv", "rwk3pz40azp5tgk42sevckodh", "tld1hlnwle6eandegfrjdz0t3", "chrgc1dl45ystu00s2tfrddnj", "v1m0m6kqoatp2d26k1lba56kr", "uiz35dw3p5guvqfxg3ns5cppj", "qic7e801g4tes4ut069vhgixi", "kzwio2uuw40ylholgjqs6a2fx", "z74xxdlb3xi6iw7jylpqb5613", "uoe9i1e84aptoxgf8nhk6zp68", "ad61oe340jk6j3nh81x1591d0"]
+description: 2026年12月3日 AI HOT 滚动精选，共 14 条。补入 Ai2 Molmo 3、MiniMax M4 和 Alien Chat 案二审，另有 MiniCPM5、Gemini 4 实时语音与后量子密码迁移消息。
+aihot_ids: ["ubu8f35tq1clz0ejtx6su14jv", "rwk3pz40azp5tgk42sevckodh", "tld1hlnwle6eandegfrjdz0t3", "chrgc1dl45ystu00s2tfrddnj", "v1m0m6kqoatp2d26k1lba56kr", "uiz35dw3p5guvqfxg3ns5cppj", "qic7e801g4tes4ut069vhgixi", "kzwio2uuw40ylholgjqs6a2fx", "z74xxdlb3xi6iw7jylpqb5613", "uoe9i1e84aptoxgf8nhk6zp68", "ad61oe340jk6j3nh81x1591d0", "dkcn21py7fowx9fcu7elnyfor", "lh39lmgejvzjio6dieq32pkd2", "cixfia95kxof1q17n10fzpls1"]
 ---
 
-> 取材参考 [AI HOT](https://aihot.news/) 及各条原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 11 条。本次取材截止北京时间 12 月 3 日 21:58。
+> 取材参考 [AI HOT](https://aihot.news/) 及各条原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 14 条。本次补查截至北京时间 12 月 4 日 08:01，补入 12 月 3 日收录的消息。
 
 ---
 
 ## 模型与产品
+
+### Ai2 发布支持三维空间定位的视觉语言模型 Molmo 3
+
+**12月04日 08:08 补充。** 艾伦人工智能研究所（Ai2）12 月 3 日发布 Molmo 3，提供 4B 和 8B 版本。模型可估测深度和表面方向、匹配不同视角下的对应点，也可用关键点、分割掩码和三维边界框定位文字描述的物体。
+
+Ai2 已提供模型权重、技术报告和 vLLM 推理插件。官方 8B 权重卡列出的许可证为 Apache 2.0。
+
+🔗 [Ai2 发布公告](https://allenai.org/blog/molmo3) · [Ai2 官方 ModelScope 模型卡](https://www.modelscope.cn/models/allenai/Molmo3-8B) · [vLLM 推理插件](https://github.com/allenai/molmo3-vllm)
+
+### MiniMax 公布原生多模态模型 MiniMax M4
+
+**12月04日 08:08 补充。** MiniMax 12 月 3 日公开 MiniMax M4 的技术报告。模型采用混合专家架构，总参数约 2.74 万亿，每个 token 激活约 660 亿参数，上下文窗口最长为 100 万 token。
+
+MiniMax 已提供模型 API，技术报告注明权重将在后续发布。
+
+🔗 [MiniMax 官方技术报告](https://github.com/MiniMax-AI/MiniMax-M4) · [MiniMax 官方模型文档](https://platform.minimax.io/docs/guides/models-intro)
 
 ### 面壁智能发布端侧模型 MiniCPM5-15B-A2.5B
 
@@ -92,6 +108,14 @@ Gemini 4 Live Translate 面向语音同传，覆盖 70 多种语言。两款模�
 ---
 
 ## 行业动态
+
+### AI 聊天应用 Alien Chat 案二审调整罪名，维持刑期
+
+**12月04日 08:08 补充。** 12 月 3 日上午，上海市第一中级人民法院就 AI 聊天应用 Alien Chat 涉黄案二审宣判。二审将两名被告人的罪名由制作淫秽物品牟利罪改为制作、传播淫秽物品牟利罪，刑期仍分别为四年和一年六个月。
+
+新京报从被告人家属处取得判决消息，扬子晚报从辩护律师处独立核实了罪名和刑期。
+
+🔗 [新京报采访](https://www.bjnews.com.cn/detail/1796277658168927.html) · [扬子晚报采访](https://www.yzwb.net/news/sh/202612/t20261203_418915.html)
 
 ### 进展补充：美国 NSA 呼吁国家安全系统加快后量子密码迁移
 
