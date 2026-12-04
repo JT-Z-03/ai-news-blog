@@ -2,16 +2,16 @@
 title: "AI 热点日报 | 2026年12月4日"
 date: 2026-12-04T00:00:00+08:00
 publishDate: 2026-12-04T08:08:06+08:00
-lastmod: 2026-12-04T14:04:52+08:00
+lastmod: 2026-12-04T22:03:56+08:00
 draft: false
 tags: ["AI", "日报"]
 categories: ["日报"]
 slug: ai-hot-2026-12-04
-description: 2026年12月4日 AI HOT 滚动精选，共 16 条。午间补充千问 Qwen4-35B-A3B、混元数学实验资料、OpenRouter 智能体研究、AI 安全研究及美国芯片出口管制听证会。
-aihot_ids: ["tjd9bbn0m2du6kv0uu4lx4hcs", "naglf45177cbsywvvtc98aeq8", "p9wcv8c5kykn1w3ua1xu01ij0", "umsqqc2wuh2pgsuzsb9xurilm", "sa7x3ajy0luf53t3idq928zru", "iz0m4664piqiidm3oegom9cct", "se5rte1whdam0v3yy699kskjz", "xvlhbknjgzhvl3zpfxr3qsa0t", "rqewu49razhy8anz26keaq4s8", "bqy7fgy3szg6ibqtwh6df2eap", "qstci8ya2akqdfr6xtc3nynqa", "m9d6jt4ft6bvmh6x21eopef12", "o9epz1qd7r5pnyofxefkmab9f", "g7wvhko57mnad1e9ywaio0he8", "k484dos1zae0nszd44tmmxtjy", "dc1hnvve5qwfme72tu6bjuwdh", "ih2qaor2jm39ytx1whcloy0cc"]
+description: 2026年12月4日 AI HOT 滚动精选，共 16 条。晚间补充 Qwen4-35B-A3B 的 SGLang 单卡部署与 Unsloth GGUF 量化，另有混元数学实验、OpenRouter 智能体研究及美国芯片出口管制听证会。
+aihot_ids: ["tjd9bbn0m2du6kv0uu4lx4hcs", "naglf45177cbsywvvtc98aeq8", "p9wcv8c5kykn1w3ua1xu01ij0", "umsqqc2wuh2pgsuzsb9xurilm", "sa7x3ajy0luf53t3idq928zru", "iz0m4664piqiidm3oegom9cct", "se5rte1whdam0v3yy699kskjz", "xvlhbknjgzhvl3zpfxr3qsa0t", "rqewu49razhy8anz26keaq4s8", "bqy7fgy3szg6ibqtwh6df2eap", "qstci8ya2akqdfr6xtc3nynqa", "m9d6jt4ft6bvmh6x21eopef12", "o9epz1qd7r5pnyofxefkmab9f", "g7wvhko57mnad1e9ywaio0he8", "k484dos1zae0nszd44tmmxtjy", "dc1hnvve5qwfme72tu6bjuwdh", "ih2qaor2jm39ytx1whcloy0cc", "kpfau9nz82dhl4016wab9t01u", "r5lkdmfkd21ij28hz1grhotyu"]
 ---
 
-> 取材参考 [AI HOT](https://aihot.news/) 及各条原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 16 条。本次取材截止北京时间 12 月 4 日 13:57。
+> 取材参考 [AI HOT](https://aihot.news/) 及各条原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 16 条。本次取材截止北京时间 12 月 4 日 21:57。
 
 ---
 
@@ -61,7 +61,9 @@ aihot_ids: ["tjd9bbn0m2du6kv0uu4lx4hcs", "naglf45177cbsywvvtc98aeq8", "p9wcv8c5k
 
 vLLM 在发布当天提供部署支持，列出的硬件包括 NVIDIA Blackwell 和 Hopper、AMD MI350X 和 MI355X，以及阿里平头哥真武 PPU。
 
-🔗 [千问官方模型卡](https://huggingface.co/Qwen/Qwen4-35B-A3B) · [Hugging Face 发布说明](https://huggingface.co/blog/qwen4?view=1) · [vLLM 首日支持说明](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b)
+**12月04日 22:03 补充。** SGLang 给出单张 32 GB RTX 5090 的部署方案，使用 NVFP4 量化，并将 n-gram 嵌入表放到主机内存。适配代码仍在独立的 PR 中。Unsloth 发布动态 GGUF 量化版，其指南建议总内存约 18 GB 的设备尝试 3-bit 版本和较短上下文。桌面工具在内存紧张时可将嵌入表放到 SSD。
+
+🔗 [千问官方模型卡](https://huggingface.co/Qwen/Qwen4-35B-A3B) · [Hugging Face 发布说明](https://huggingface.co/blog/qwen4?view=1) · [vLLM 首日支持说明](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b) · [SGLang 部署指南](https://github.com/sgl-project/sglang/blob/main/docs/cookbook/autoregressive/Qwen/Qwen4-35B-A3B.mdx) · [Unsloth 本地运行指南](https://unsloth.ai/docs/models/qwen4#qwen4-35b-a3b-requirements)
 
 ---
 
