@@ -2,16 +2,28 @@
 title: "AI 热点日报 | 2026年12月6日"
 date: 2026-12-06T00:00:00+08:00
 publishDate: 2026-12-06T08:05:20+08:00
-lastmod: 2026-12-06T08:05:20+08:00
+lastmod: 2026-12-06T22:07:32+08:00
 draft: false
 tags: ["AI", "日报"]
 categories: ["日报"]
 slug: ai-hot-2026-12-06
-description: 2026年12月6日 AI HOT 滚动精选，共 1 条。Anthropic 与 OpenAI 联合披露密码学安全发现，计划将自身系统的后量子密码迁移提前至 2027 年上半年。
-aihot_ids: ["ujdegcwcs84zpwby1npilkvrb"]
+description: 2026年12月6日 AI HOT 滚动精选，共 2 条。克雷数学研究所回应黎曼猜想的形式化证明，Anthropic 与 OpenAI 联合披露密码学安全发现。
+aihot_ids: ["ujdegcwcs84zpwby1npilkvrb", "is5kvohl0trevkcn7y0exjn48"]
 ---
 
-> 取材参考 [AI HOT](https://aihot.news/) 及原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 1 条。本次取材截止北京时间 12 月 6 日 08:03。
+> 取材参考 [AI HOT](https://aihot.news/) 及原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 2 条。本次取材截止北京时间 12 月 6 日 22:02。
+
+---
+
+## 研究进展
+
+### 进展补充｜克雷数学研究所回应黎曼猜想的形式化证明
+
+**12月06日 22:07 补充，研究所声明发布于 12 月 4 日，AI HOT 于北京时间 12 月 6 日收录。** 继[黎曼猜想的原版与短版 Lean 证明通过机器核验](/posts/ai-hot-2026-11-28/)后，克雷数学研究所发布声明，称 Levent Alpöge 公布这项成果具有重大历史意义。研究所表示，会继续跟进数学界对证明的理解，其评审原则仍重视证明的正确性，以及在理解基础上形成的广泛认可。
+
+研究所仍将黎曼猜想列为待解问题，声明未公布授奖决定。按现行规则，候选证明须在符合资格的出版物上发表满两年，并获得国际数学界的普遍认可，研究所才会考虑该解答。
+
+🔗 [克雷数学研究所声明](https://www.claymath.org/news/millennium-prize-problems-update/) · [黎曼猜想官方页面](https://www.claymath.org/millennium/Riemann-Hypothesis/) · [千禧年难题评奖规则](https://www.claymath.org/millennium-problems/rules/)
 
 ---
 
