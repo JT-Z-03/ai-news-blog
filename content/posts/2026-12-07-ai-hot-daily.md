@@ -2,20 +2,28 @@
 title: "AI 热点日报 | 2026年12月7日"
 date: 2026-12-07T00:00:00+08:00
 publishDate: 2026-12-07T08:09:12+08:00
-lastmod: 2026-12-07T08:09:12+08:00
+lastmod: 2026-12-07T14:07:27+08:00
 draft: false
 tags: ["AI", "日报"]
 categories: ["日报"]
 slug: ai-hot-2026-12-07
-description: 2026年12月7日 AI HOT 滚动精选，共 2 条。媒体披露美国政府要求 AI 实验室暂停部分密码学研究，YouTube 逐步将纯 AI 曲目排除出音乐订阅分成。
-aihot_ids: ["grgwbls2gm409v4vnzh5el8g9", "t8i5y93eswhnsvizx4fpohrm6"]
+description: 2026年12月7日 AI HOT 滚动精选，共 3 条。OpenRouter 比较 DeepSeek 与 Claude 的编码会话成本，媒体披露美国政府要求 AI 实验室暂停部分密码学研究，YouTube 逐步将纯 AI 曲目排除出音乐订阅分成。
+aihot_ids: ["grgwbls2gm409v4vnzh5el8g9", "t8i5y93eswhnsvizx4fpohrm6", "xia13y0ms9jadbm3mq2zyy0rp"]
 ---
 
-> 取材参考 [AI HOT](https://aihot.news/) 及原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 2 条。本次取材截止北京时间 12 月 7 日 08:04。
+> 取材参考 [AI HOT](https://aihot.news/) 及原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 3 条。本次取材截止北京时间 12 月 7 日 14:04。
 
 ---
 
 ## 行业动态
+
+### OpenRouter 对比 DeepSeek 与 Claude 的编码会话成本
+
+**12月07日 14:07 补充。** OpenRouter 12 月 7 日公布一组 Claude Code 付费会话统计。样本来自截至 11 月 1 日的 30 天，长度为 10 至 49 轮的会话中，DeepSeek V4.1 Flash 1017 的费用中位数为 0.027 美元，Claude Haiku 5.5 为 0.043 美元，Sonnet 5.5 为 0.53 美元，Opus 5.5 为 1.33 美元。
+
+OpenRouter 另用一项多币种账本编码任务测试了两款 DeepSeek 和三款 Claude 模型。五款模型的两次运行均通过全部 10 项隐藏测试。费用数据反映的是平台上这段时间的付费会话，测试结果只覆盖这一项任务。
+
+🔗 [OpenRouter 原文](https://openrouter.ai/blog/insights/deepseek-vs-claude/)
 
 ### 进展｜媒体披露美国政府要求 AI 实验室暂停部分密码学研究
 
