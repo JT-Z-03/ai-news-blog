@@ -2,16 +2,16 @@
 title: "AI 热点日报 | 2026年12月8日"
 date: 2026-12-08T00:00:00+08:00
 publishDate: 2026-12-08T08:12:50+08:00
-lastmod: 2026-12-08T14:05:45+08:00
+lastmod: 2026-12-08T22:08:24+08:00
 draft: false
 tags: ["AI", "日报"]
 categories: ["日报"]
 slug: ai-hot-2026-12-08
-description: 2026年12月8日 AI HOT 滚动精选，共 8 条。PFN 开放 PLaMo 3 Translate 翻译 API，蚂蚁百灵公开模型权重，Ai2 公布百米网格天气预报模型，Anthropic 发布社科随机试验。
-aihot_ids: ["z2t73byvtylpl830uom6uk14p", "eekcf18ngib653b02wbk1r3me", "n9ivcfclfbz7ucgt379yy4qzi", "akb92r29d71pr0h6pi4b90j6w", "f24tjrazygquprqcrny55k7ih", "t5l043l0vfow119a7gmgd4dcs", "q9azxqxg4bpkm5w589ez7ow13", "hknqa4a6he7eogo0c6113vbmf"]
+description: 2026年12月8日 AI HOT 滚动精选，共 13 条。Claude 新增 QuickBooks 总账插件，阿里发布 HappyWan，MiniMax 开源 SSD 缓存引擎，Trail of Bits 分享补丁审查经验，微软提出 AI 安全立法建议。
+aihot_ids: ["z2t73byvtylpl830uom6uk14p", "eekcf18ngib653b02wbk1r3me", "n9ivcfclfbz7ucgt379yy4qzi", "akb92r29d71pr0h6pi4b90j6w", "f24tjrazygquprqcrny55k7ih", "t5l043l0vfow119a7gmgd4dcs", "q9azxqxg4bpkm5w589ez7ow13", "hknqa4a6he7eogo0c6113vbmf", "p57995hxivrz2juipee98jcpi", "ftt31yg8l6rbd9i4gljkie8j0", "mrvwt8ycoc0wxatbxq7uzmq1u", "dcjw829my3jxnydmqasa48162", "jig2gj11s5gxbsnomd20itczp"]
 ---
 
-> 取材参考 [AI HOT](https://aihot.news/) 及原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 8 条。本次取材截止北京时间 12 月 8 日 14:02。
+> 取材参考 [AI HOT](https://aihot.news/) 及原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 13 条。本次取材截止北京时间 12 月 8 日 22:02。
 
 ---
 
@@ -28,6 +28,30 @@ aihot_ids: ["z2t73byvtylpl830uom6uk14p", "eekcf18ngib653b02wbk1r3me", "n9ivcfclf
 **12月08日 14:05 补充。** 日本 Preferred Networks（PFN）于 12 月 8 日开放 PLaMo 3 Translate 的 80 亿参数版 API，支持 53 种语言。继[11 月公开模型权重](/posts/ai-hot-2026-11-05/)后，开发者现在也可以通过 API 将翻译接入网站、应用或游戏。官方含税单价为每百万输入 token 66 日元、每百万输出 token 275 日元。免费试用持续至 2027 年 1 月 31 日，设有调用限额。
 
 🔗 [PFN 发布公告](https://www.preferred.jp/ja/news/pr20261208) · [翻译 API 文档](https://docs.dev.plamo.preferredai.jp/en/translate)
+
+### 进展｜Claude 的 QuickBooks 插件支持更新总账
+
+**12月08日 22:08 补充。** Anthropic 与 Intuit 于 12 月 8 日发布 QuickBooks in Claude 插件。新插件支持读写企业总账，小企业主可在 Claude 中整理交易类别、对账和管理账单，并在变更保存前审核授权。插件面向美国用户开放，适用于所有 Claude 套餐，部分功能取决于 QuickBooks 套餐。面向会计师事务所的 Intuit Accountant Suite 插件也在美国进入测试。
+
+🔗 [Anthropic 发布公告](https://claude.com/resources/articles/intuit-quickbooks-in-claude) · [Claude 帮助中心](https://support.claude.com/en/articles/18795823-use-intuit-quickbooks-in-claude)
+
+### 补充｜阿里发布 HappyWan，Runware 开放视频生成 API
+
+**12月08日 22:08 补充。** 阿里云于 12 月 7 日上架 HappyWan 和速度更快的 HappyWan Prime，Runware 同日开放 API。标准版支持文本、图片首尾帧及参考素材生成视频，也支持延长视频，单次最长 45 秒，最高 1080p。Runware 文档列出了原生音频和视频编辑能力。AI HOT 于北京时间 12 月 8 日收录接入公告。
+
+🔗 [阿里云上架记录](https://www.alibabacloud.com/help/tc/model-studio/newly-released-models) · [Runware API 文档](https://runware.ai/docs/models/alibaba-happywan)
+
+### 进展补充｜MiniMax 开源 M4 的 SSD 缓存读写引擎
+
+**12月08日 22:08 补充。** MiniMax 于 12 月 7 日宣布以 MIT 许可证开放 MFlashKV。该引擎用于[此前发布的 MiniMax M4](/posts/ai-hot-2026-12-03/)，把长上下文推理用到的部分 KV 缓存存入 NVMe SSD，并在模型计算时预取后续需要的数据。MiniMax 报告，在其 M4 测试中，使用 SSD 的方案与全用 GPU 高带宽显存（HBM）的方案每个输出 token 耗时接近。官方给出的约 99.4% 降幅比较的是每 GB 存储介质成本。AI HOT 于北京时间 12 月 8 日收录。
+
+🔗 [MiniMax 技术说明](https://www.minimax.io/blog/mflashkv-open) · [MFlashKV 代码与许可证](https://github.com/MiniMax-AI/MFlashKV)
+
+### Trail of Bits 发布开源项目安全补丁审查指南
+
+**12月08日 22:08 补充。** Trail of Bits 于 12 月 8 日发布补丁指南，汇总其 Patch the Planet 项目推动 500 多项修复合入上游的经验。指南建议先按项目的威胁模型判断问题影响，验证补丁是否引入功能回归，再把测试结果和变更依据交给维护者审阅。
+
+🔗 [Trail of Bits 发布说明](https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/)
 
 ---
 
@@ -72,6 +96,12 @@ Goodfire 12 月 7 日介绍了一套面向 Kimi K3.1 Pro 的监控组件。它�
 继[塔布勒岭校园枪击案相关原告对 OpenAI 提起诉讼](/posts/ai-hot-2026-09-02/)，美国加州北区联邦法院 12 月 3 日作出封存裁定，允许涉案诉讼中的部分 ChatGPT 对话公开，并保留有限删节。OpenAI 随后公开此前递交的驳回动议，主张公司对用户的相关对话不负有向警方发出警告的法律义务。TechCrunch 12 月 7 日报道了这一程序进展，AI HOT 于北京时间 12 月 8 日收录。法院的本次裁定只涉及诉讼材料的公开范围。
 
 🔗 [美国加州北区联邦法院裁定](https://storage.courtlistener.com/recap/gov.uscourts.cand.479418/gov.uscourts.cand.479418.40.0.pdf) · [TechCrunch 报道](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/)
+
+### 微软呼吁美国国会在 2027 年上半年通过 AI 安全立法
+
+**12月08日 22:08 补充。** 微软总裁兼副董事长 Brad Smith 于 12 月 8 日发布 AI 安全白皮书并提出立法建议。微软主张把政府强制评估纳入先进前沿模型的发布流程，并授权政府暂停风险过高的模型发布。其他建议包括要求云服务商按风险核验高风险算力和模型客户身份，以及建立重大 AI 事件的报告和响应机制。
+
+🔗 [微软官方说明及白皮书入口](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/)
 
 ---
 
