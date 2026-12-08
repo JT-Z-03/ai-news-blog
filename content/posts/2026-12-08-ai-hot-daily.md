@@ -2,16 +2,16 @@
 title: "AI 热点日报 | 2026年12月8日"
 date: 2026-12-08T00:00:00+08:00
 publishDate: 2026-12-08T08:12:50+08:00
-lastmod: 2026-12-08T08:12:50+08:00
+lastmod: 2026-12-08T14:05:45+08:00
 draft: false
 tags: ["AI", "日报"]
 categories: ["日报"]
 slug: ai-hot-2026-12-08
-description: 2026年12月8日 AI HOT 滚动精选，共 7 条。蚂蚁百灵公开模型权重，Ai2 公布百米网格天气预报模型，Anthropic 发布社科随机试验，美国众议院公开英伟达访谈笔录。
-aihot_ids: ["z2t73byvtylpl830uom6uk14p", "eekcf18ngib653b02wbk1r3me", "n9ivcfclfbz7ucgt379yy4qzi", "akb92r29d71pr0h6pi4b90j6w", "f24tjrazygquprqcrny55k7ih", "t5l043l0vfow119a7gmgd4dcs", "q9azxqxg4bpkm5w589ez7ow13"]
+description: 2026年12月8日 AI HOT 滚动精选，共 8 条。PFN 开放 PLaMo 3 Translate 翻译 API，蚂蚁百灵公开模型权重，Ai2 公布百米网格天气预报模型，Anthropic 发布社科随机试验。
+aihot_ids: ["z2t73byvtylpl830uom6uk14p", "eekcf18ngib653b02wbk1r3me", "n9ivcfclfbz7ucgt379yy4qzi", "akb92r29d71pr0h6pi4b90j6w", "f24tjrazygquprqcrny55k7ih", "t5l043l0vfow119a7gmgd4dcs", "q9azxqxg4bpkm5w589ez7ow13", "hknqa4a6he7eogo0c6113vbmf"]
 ---
 
-> 取材参考 [AI HOT](https://aihot.news/) 及原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 7 条。本次取材截止北京时间 12 月 8 日 08:07。
+> 取材参考 [AI HOT](https://aihot.news/) 及原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 8 条。本次取材截止北京时间 12 月 8 日 14:02。
 
 ---
 
@@ -22,6 +22,12 @@ aihot_ids: ["z2t73byvtylpl830uom6uk14p", "eekcf18ngib653b02wbk1r3me", "n9ivcfclf
 继[11 月开放平台上线](/posts/ai-hot-2026-11-06/)，蚂蚁百灵于北京时间 12 月 8 日凌晨宣布开放 Ling-3.2-flash 权重，采用 MIT 许可证。这款混合专家模型总参数为 5600 亿，激活参数为 250 亿，支持文本、图像及视频输入。此次更新让研究者可以下载权重，在自己的环境中部署和评估模型。
 
 🔗 [蚂蚁百灵模型卡及权重](https://huggingface.co/inclusionAI/Ling-3.2-flash) · [蚂蚁百灵公告](https://x.com/AntLingAGI/status/2129983905034100982)
+
+### 进展｜PFN 开放 PLaMo 3 Translate 翻译 API
+
+**12月08日 14:05 补充。** 日本 Preferred Networks（PFN）于 12 月 8 日开放 PLaMo 3 Translate 的 80 亿参数版 API，支持 53 种语言。继[11 月公开模型权重](/posts/ai-hot-2026-11-05/)后，开发者现在也可以通过 API 将翻译接入网站、应用或游戏。官方含税单价为每百万输入 token 66 日元、每百万输出 token 275 日元。免费试用持续至 2027 年 1 月 31 日，设有调用限额。
+
+🔗 [PFN 发布公告](https://www.preferred.jp/ja/news/pr20261208) · [翻译 API 文档](https://docs.dev.plamo.preferredai.jp/en/translate)
 
 ---
 
