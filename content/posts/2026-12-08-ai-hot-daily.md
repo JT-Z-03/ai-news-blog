@@ -2,16 +2,16 @@
 title: "AI 热点日报 | 2026年12月8日"
 date: 2026-12-08T00:00:00+08:00
 publishDate: 2026-12-08T08:12:50+08:00
-lastmod: 2026-12-08T22:08:24+08:00
+lastmod: 2026-12-09T08:17:29+08:00
 draft: false
 tags: ["AI", "日报"]
 categories: ["日报"]
 slug: ai-hot-2026-12-08
-description: 2026年12月8日 AI HOT 滚动精选，共 13 条。Claude 新增 QuickBooks 总账插件，阿里发布 HappyWan，MiniMax 开源 SSD 缓存引擎，Trail of Bits 分享补丁审查经验，微软提出 AI 安全立法建议。
-aihot_ids: ["z2t73byvtylpl830uom6uk14p", "eekcf18ngib653b02wbk1r3me", "n9ivcfclfbz7ucgt379yy4qzi", "akb92r29d71pr0h6pi4b90j6w", "f24tjrazygquprqcrny55k7ih", "t5l043l0vfow119a7gmgd4dcs", "q9azxqxg4bpkm5w589ez7ow13", "hknqa4a6he7eogo0c6113vbmf", "p57995hxivrz2juipee98jcpi", "ftt31yg8l6rbd9i4gljkie8j0", "mrvwt8ycoc0wxatbxq7uzmq1u", "dcjw829my3jxnydmqasa48162", "jig2gj11s5gxbsnomd20itczp"]
+description: 2026年12月8日 AI HOT 滚动精选，共 15 条。补入 Factory 企业智能体评测与斯坦福评测条款研究，另有 Claude 总账插件、MiniMax 缓存引擎和微软 AI 安全立法建议。
+aihot_ids: ["z2t73byvtylpl830uom6uk14p", "eekcf18ngib653b02wbk1r3me", "n9ivcfclfbz7ucgt379yy4qzi", "akb92r29d71pr0h6pi4b90j6w", "f24tjrazygquprqcrny55k7ih", "t5l043l0vfow119a7gmgd4dcs", "q9azxqxg4bpkm5w589ez7ow13", "hknqa4a6he7eogo0c6113vbmf", "p57995hxivrz2juipee98jcpi", "ftt31yg8l6rbd9i4gljkie8j0", "mrvwt8ycoc0wxatbxq7uzmq1u", "dcjw829my3jxnydmqasa48162", "jig2gj11s5gxbsnomd20itczp", "um0w20znu53rsuvwpwr7c75mb", "ycl4uow5p8ffdmk355y87739a", "a5tj9xg0iw7j3or9y56gx2xv4"]
 ---
 
-> 取材参考 [AI HOT](https://aihot.news/) 及原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 13 条。本次取材截止北京时间 12 月 8 日 22:02。
+> 取材参考 [AI HOT](https://aihot.news/) 及原始来源。本期为截至本次更新时间的精选，含必要迟到补充，共 15 条。本次取材截止北京时间 12 月 9 日 08:05，补入 12 月 8 日晚间收录的消息。
 
 ---
 
@@ -81,6 +81,18 @@ Goodfire 12 月 7 日介绍了一套面向 Kimi K3.1 Pro 的监控组件。它�
 
 🔗 [英国 AISI 研究综述](https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people)
 
+### Factory 发布企业智能体评测 FEII v1.0
+
+**12月09日 08:17 补充。** Factory Research 于 12 月 8 日公布 FEII v1.0。首版包含五组共 61 项任务，侧重企业软件工程中的复杂、多步骤工作。评测在 Factory 自己的智能体框架内运行，同时记录解题通过率和每项任务消耗的 Factory 积分。这组数据可以比较同一框架中的模型表现和成本。
+
+🔗 [Factory 评测方法与首期榜单](https://factory.com/news/factory-enterprise-intelligence-index)
+
+### 斯坦福研究追踪限制独立评测的合同条款
+
+**12月09日 08:17 补充。** 斯坦福 HAI 于 12 月 8 日介绍一项基于近 10 万份服务条款和相关文件的研究。团队识别出 1,500 多份包含限制评测、比较或披露结果条款的文件。在 2019 至 2026 年有历史版本可比的子样本中，这类条款在文件中的占比相对上升约 70%。研究还记录了部分企业要求撤回论文或事前审查发布结果的案例。
+
+🔗 [斯坦福 HAI 研究说明](https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it) · [研究论文](https://dho.stanford.edu/wp-content/uploads/Benchmark_Gags.pdf)
+
 ---
 
 ## 行业动态
@@ -101,7 +113,9 @@ Goodfire 12 月 7 日介绍了一套面向 Kimi K3.1 Pro 的监控组件。它�
 
 **12月08日 22:08 补充。** 微软总裁兼副董事长 Brad Smith 于 12 月 8 日发布 AI 安全白皮书并提出立法建议。微软主张把政府强制评估纳入先进前沿模型的发布流程，并授权政府暂停风险过高的模型发布。其他建议包括要求云服务商按风险核验高风险算力和模型客户身份，以及建立重大 AI 事件的报告和响应机制。
 
-🔗 [微软官方说明及白皮书入口](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/)
+**12月09日 08:17 补充。** 微软 AI 负责人 Mustafa Suleyman 同日也提出，政府应以可审计的技术指标界定前沿模型的开发速度，举例包括以预训练困惑度和后训练计算量作为衡量依据。
+
+🔗 [微软官方说明及白皮书入口](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/) · [Microsoft AI 补充说明](https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/)
 
 ---
 
